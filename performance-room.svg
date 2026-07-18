@@ -1,0 +1,93 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="perfCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E1520"/>
+      <stop offset="100%" stop-color="#080D14"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="#060A10"/>
+
+  <g font-family="Consolas, monospace">
+    <!-- helper macro simulated by repeating groups; 4 columns x 2 rows, each 280x120 with 20 gutter -->
+
+    <!-- CPU -->
+    <g transform="translate(20,20)">
+      <rect width="280" height="120" rx="12" fill="url(#perfCard)" stroke="#1B2635" stroke-width="1"/>
+      <text x="18" y="26" font-size="11" fill="#8092A3" letter-spacing="1">CPU</text>
+      <text x="262" y="26" text-anchor="end" font-size="17" fill="#46E1D1">38%</text>
+      <polyline points="18,90 50,78 82,88 114,70 146,82 178,65 210,75 262,60" fill="none" stroke="#46E1D1" stroke-width="1.6" stroke-dasharray="260" stroke-dashoffset="260">
+        <animate attributeName="stroke-dashoffset" values="260;0" dur="1.8s" fill="freeze"/>
+      </polyline>
+    </g>
+
+    <!-- RAM -->
+    <g transform="translate(310,20)">
+      <rect width="280" height="120" rx="12" fill="url(#perfCard)" stroke="#1B2635" stroke-width="1"/>
+      <text x="18" y="26" font-size="11" fill="#8092A3" letter-spacing="1">RAM</text>
+      <text x="262" y="26" text-anchor="end" font-size="17" fill="#46E1D1">54%</text>
+      <polyline points="18,70 50,80 82,60 114,72 146,58 178,68 210,55 262,62" fill="none" stroke="#46E1D1" stroke-width="1.6" stroke-dasharray="260" stroke-dashoffset="260">
+        <animate attributeName="stroke-dashoffset" values="260;0" dur="1.8s" begin="0.1s" fill="freeze"/>
+      </polyline>
+    </g>
+
+    <!-- Threads -->
+    <g transform="translate(600,20)">
+      <rect width="280" height="120" rx="12" fill="url(#perfCard)" stroke="#1B2635" stroke-width="1"/>
+      <text x="18" y="26" font-size="11" fill="#8092A3" letter-spacing="1">THREADS</text>
+      <text x="262" y="26" text-anchor="end" font-size="17" fill="#8C7CFF">64</text>
+      <polyline points="18,85 50,75 82,80 114,60 146,72 178,55 210,68 262,50" fill="none" stroke="#8C7CFF" stroke-width="1.6" stroke-dasharray="260" stroke-dashoffset="260">
+        <animate attributeName="stroke-dashoffset" values="260;0" dur="1.8s" begin="0.2s" fill="freeze"/>
+      </polyline>
+    </g>
+
+    <!-- TPS -->
+    <g transform="translate(890,20)">
+      <rect width="280" height="120" rx="12" fill="url(#perfCard)" stroke="#1B2635" stroke-width="1"/>
+      <text x="18" y="26" font-size="11" fill="#8092A3" letter-spacing="1">TPS</text>
+      <text x="262" y="26" text-anchor="end" font-size="17" fill="#8C7CFF">820/s</text>
+      <polyline points="18,60 50,70 82,50 114,65 146,45 178,58 210,42 262,55" fill="none" stroke="#8C7CFF" stroke-width="1.6" stroke-dasharray="260" stroke-dashoffset="260">
+        <animate attributeName="stroke-dashoffset" values="260;0" dur="1.8s" begin="0.3s" fill="freeze"/>
+      </polyline>
+    </g>
+
+    <!-- Latency -->
+    <g transform="translate(20,160)">
+      <rect width="280" height="120" rx="12" fill="url(#perfCard)" stroke="#1B2635" stroke-width="1"/>
+      <text x="18" y="26" font-size="11" fill="#8092A3" letter-spacing="1">LATENCY</text>
+      <text x="262" y="26" text-anchor="end" font-size="17" fill="#59E28C">46ms</text>
+      <polyline points="18,70 50,65 82,75 114,60 146,68 178,55 210,62 262,58" fill="none" stroke="#59E28C" stroke-width="1.6" stroke-dasharray="260" stroke-dashoffset="260">
+        <animate attributeName="stroke-dashoffset" values="260;0" dur="1.8s" begin="0.4s" fill="freeze"/>
+      </polyline>
+    </g>
+
+    <!-- Memory -->
+    <g transform="translate(310,160)">
+      <rect width="280" height="120" rx="12" fill="url(#perfCard)" stroke="#1B2635" stroke-width="1"/>
+      <text x="18" y="26" font-size="11" fill="#8092A3" letter-spacing="1">MEMORY</text>
+      <text x="262" y="26" text-anchor="end" font-size="17" fill="#59E28C">512MB</text>
+      <polyline points="18,80 50,72 82,78 114,65 146,74 178,60 210,70 262,63" fill="none" stroke="#59E28C" stroke-width="1.6" stroke-dasharray="260" stroke-dashoffset="260">
+        <animate attributeName="stroke-dashoffset" values="260;0" dur="1.8s" begin="0.5s" fill="freeze"/>
+      </polyline>
+    </g>
+
+    <!-- Errors -->
+    <g transform="translate(600,160)">
+      <rect width="280" height="120" rx="12" fill="url(#perfCard)" stroke="#1B2635" stroke-width="1"/>
+      <text x="18" y="26" font-size="11" fill="#8092A3" letter-spacing="1">ERRORS</text>
+      <text x="262" y="26" text-anchor="end" font-size="17" fill="#FF5D6C">2</text>
+      <polyline points="18,95 50,96 82,94 114,80 146,95 178,96 210,93 262,95" fill="none" stroke="#FF5D6C" stroke-width="1.6" stroke-dasharray="260" stroke-dashoffset="260">
+        <animate attributeName="stroke-dashoffset" values="260;0" dur="1.8s" begin="0.6s" fill="freeze"/>
+      </polyline>
+    </g>
+
+    <!-- Load -->
+    <g transform="translate(890,160)">
+      <rect width="280" height="120" rx="12" fill="url(#perfCard)" stroke="#1B2635" stroke-width="1"/>
+      <text x="18" y="26" font-size="11" fill="#8092A3" letter-spacing="1">LOAD</text>
+      <text x="262" y="26" text-anchor="end" font-size="17" fill="#FFB454">1.2</text>
+      <polyline points="18,75 50,70 82,78 114,68 146,72 178,64 210,70 262,66" fill="none" stroke="#FFB454" stroke-width="1.6" stroke-dasharray="260" stroke-dashoffset="260">
+        <animate attributeName="stroke-dashoffset" values="260;0" dur="1.8s" begin="0.7s" fill="freeze"/>
+      </polyline>
+    </g>
+  </g>
+</svg>

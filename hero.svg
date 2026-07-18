@@ -1,0 +1,72 @@
+<svg width="1200" height="480" viewBox="0 0 1200 480" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#060A10"/>
+      <stop offset="100%" stop-color="#080D14"/>
+    </linearGradient>
+    <radialGradient id="auroraA" cx="30%" cy="26%" r="55%">
+      <stop offset="0%" stop-color="#46E1D1" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#46E1D1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraB" cx="72%" cy="68%" r="50%">
+      <stop offset="0%" stop-color="#8C7CFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#8C7CFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#C7DDE4"/>
+      <stop offset="130%" stop-color="#46E1D1"/>
+    </linearGradient>
+    <pattern id="gridV" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#101822" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="480" fill="url(#bgV)"/>
+  <rect width="1200" height="480" fill="url(#gridV)" opacity="0.6"/>
+  <rect width="1200" height="480" fill="url(#auroraA)"/>
+  <rect width="1200" height="480" fill="url(#auroraB)"/>
+
+  <!-- neural particle field (static network, twinkling nodes) -->
+  <g stroke="#46E1D1" stroke-width="1" opacity="0.22">
+    <line x1="120" y1="90" x2="260" y2="150"/>
+    <line x1="260" y1="150" x2="180" y2="230"/>
+    <line x1="940" y1="120" x2="1060" y2="200"/>
+    <line x1="1060" y1="200" x2="980" y2="300"/>
+    <line x1="820" y1="380" x2="960" y2="420"/>
+    <line x1="200" y1="360" x2="330" y2="400"/>
+  </g>
+  <g fill="#E9F2F6">
+    <circle cx="120" cy="90" r="2"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="260" cy="150" r="2.2"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="180" cy="230" r="1.6"><animate attributeName="opacity" values="0.8;0.3;0.8" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="940" cy="120" r="2"><animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="1060" cy="200" r="1.8"><animate attributeName="opacity" values="1;0.4;1" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="980" cy="300" r="2"><animate attributeName="opacity" values="0.4;0.9;0.4" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="820" cy="380" r="1.6"><animate attributeName="opacity" values="0.9;0.3;0.9" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="200" cy="360" r="2"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.9s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- kicker: system online -->
+  <g transform="translate(600,110)" text-anchor="middle">
+    <circle cx="-58" cy="-4" r="4" fill="#59E28C"><animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/></circle>
+    <text x="-44" y="0" font-family="Consolas, monospace" font-size="13" fill="#46E1D1" letter-spacing="4" text-anchor="start">SYSTEM ONLINE</text>
+  </g>
+
+  <!-- title -->
+  <text x="600" y="220" text-anchor="middle" font-family="'Segoe UI', Helvetica, sans-serif" font-weight="700" font-size="86" letter-spacing="-1" fill="url(#titleG)">MUHAMMAD AHAD</text>
+
+  <text x="600" y="268" text-anchor="middle" font-family="'Segoe UI', Helvetica, sans-serif" font-weight="500" font-size="23" fill="#E9F2F6">Software Quality Assurance Engineer</text>
+
+  <text x="600" y="300" text-anchor="middle" font-family="Consolas, monospace" font-size="14" fill="#8092A3" letter-spacing="1">// Testing Beyond Expectations</text>
+
+  <!-- HUD corner frame -->
+  <g stroke="#46E1D1" stroke-width="1.4" fill="none" opacity="0.55">
+    <path d="M28 24 H74 M28 24 V60"/>
+    <path d="M1172 24 H1126 M1172 24 V60"/>
+    <path d="M28 456 H74 M28 456 V420"/>
+    <path d="M1172 456 H1126 M1172 456 V420"/>
+  </g>
+
+  <line x1="440" y1="380" x2="760" y2="380" stroke="#182231" stroke-width="1"/>
+</svg>
